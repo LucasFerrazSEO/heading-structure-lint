@@ -1,4 +1,4 @@
-**English** · [Português (Brasil)](README.pt-BR.md)
+**English** · [Português (Brasil)](README.pt-BR.md) · [Español](README.es.md)
 
 # heading-structure-lint
 
@@ -19,6 +19,8 @@ prints its report in Brazilian Portuguese.
 - [Usage](#usage)
 - [FAQ](#faq)
 - [Limitations](#limitations)
+- [Learn more](#learn-more)
+- [Related repositories](#related-repositories)
 - [Contributing](#contributing)
 - [Author](#author)
 - [License](#license)
@@ -111,6 +113,24 @@ No. It only flags the problem. Fixing the HTML is manual.
 It analyzes the order of headings in the HTML, not the rendered visual
 order. CSS that visually reorders the page is not detected. It does not
 judge whether the heading text is good, only the structure.
+
+## Learn more
+
+These pages explain the subject in more depth. They are written in Brazilian Portuguese.
+
+- [O que é SEO on-page?](https://lucasferrazseo.com/glossario/seo-on-page/) (glossary entry, Lucas Ferraz SEO): what on-page SEO covers (title, meta description, headings, URL, alt, internal links) and what to review first.
+- [SEO on page e o que otimizar no site](https://lucasferrazseo.com/blog/seo-estrategico/seo-on-page/) (article on the Lucas Ferraz SEO blog): what to adjust first on each page, from title and description to content, following search intent.
+- [O que é SEO técnico?](https://lucasferrazseo.com/glossario/seo-tecnico/) (glossary entry, Lucas Ferraz SEO): the structure that lets Google and AI systems read a site, with the minimum for each item.
+
+## Related repositories
+
+Other open source repositories by the same author:
+
+- [chunk-boundary-lint](https://github.com/LucasFerrazSEO/chunk-boundary-lint): CLI that checks whether the first paragraph of each section stands on its own when an AI extracts it.
+- [faq-schema-parity-check](https://github.com/LucasFerrazSEO/faq-schema-parity-check): CLI that compares the visible FAQ in the HTML with the FAQPage in the JSON-LD.
+- [snippet-pixel-measure](https://github.com/LucasFerrazSEO/snippet-pixel-measure): CLI that estimates title and meta description width in pixels.
+- [keyword-density-report](https://github.com/LucasFerrazSEO/keyword-density-report): CLI for keyword density and top n-grams, tuned for Brazilian Portuguese.
+- [og-image-check](https://github.com/LucasFerrazSEO/og-image-check): CLI that checks a URL's og:image exists and reports its real dimensions.
 
 ## Contributing
 

@@ -1,4 +1,4 @@
-[English](README.md) · **Português (Brasil)**
+[English](README.md) · **Português (Brasil)** · [Español](README.es.md)
 
 # heading-structure-lint
 
@@ -18,6 +18,8 @@ esperado) e heading vazio. Roda localmente, sobre um arquivo HTML.
 - [Uso](#uso)
 - [Perguntas frequentes](#perguntas-frequentes)
 - [Limitações](#limitações)
+- [Saiba mais](#saiba-mais)
+- [Repositórios relacionados](#repositórios-relacionados)
 - [Como contribuir](#como-contribuir)
 - [Autor](#autor)
 - [Licença](#licença)
@@ -112,6 +114,24 @@ Não. Só aponta o problema; a correção do HTML é manual.
 Analisa a ordem dos headings no HTML, não a ordem visual renderizada. CSS
 que reordena visualmente a página não é detectado. Não avalia se o texto
 do heading é bom, só a estrutura.
+
+## Saiba mais
+
+Estas páginas explicam o assunto com mais profundidade.
+
+- [O que é SEO on-page?](https://lucasferrazseo.com/glossario/seo-on-page/) (verbete do glossário da Lucas Ferraz SEO): o que o SEO on-page reúne (título, meta description, headings, URL, alt, links internos) e o que revisar primeiro.
+- [SEO on page e o que otimizar no site](https://lucasferrazseo.com/blog/seo-estrategico/seo-on-page/) (artigo do blog da Lucas Ferraz SEO): o que ajustar primeiro em cada página, do título e da descrição ao conteúdo, pela intenção da busca.
+- [O que é SEO técnico?](https://lucasferrazseo.com/glossario/seo-tecnico/) (verbete do glossário da Lucas Ferraz SEO): a estrutura que deixa o Google e as IAs lerem o site, com o mínimo de cada item.
+
+## Repositórios relacionados
+
+Outros repositórios de código aberto do mesmo autor:
+
+- [chunk-boundary-lint](https://github.com/LucasFerrazSEO/chunk-boundary-lint): CLI que confere se o primeiro parágrafo de cada seção se sustenta sozinho quando uma IA o extrai.
+- [faq-schema-parity-check](https://github.com/LucasFerrazSEO/faq-schema-parity-check): CLI que compara o FAQ visível no HTML com o FAQPage do JSON-LD.
+- [snippet-pixel-measure](https://github.com/LucasFerrazSEO/snippet-pixel-measure): CLI que estima a largura do title e da meta description em pixels.
+- [keyword-density-report](https://github.com/LucasFerrazSEO/keyword-density-report): CLI de densidade de palavra-chave e n-gramas mais frequentes, ajustada para o português do Brasil.
+- [og-image-check](https://github.com/LucasFerrazSEO/og-image-check): CLI que confere se a og:image de uma URL existe e informa as dimensões reais.
 
 ## Como contribuir
 
