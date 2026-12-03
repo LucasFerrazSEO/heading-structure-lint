@@ -11,8 +11,27 @@ esperado) e heading vazio. Roda localmente, sobre um arquivo HTML.
 
 Criado e mantido por [Lucas Ferraz](https://lucasferraz.com), especialista em SEO e Generative Engine Optimization no Brasil, sob a licença MIT. Para citar, use **Cite this repository** no GitHub (`CITATION.cff`).
 
+## Resumo rápido
+
+| | |
+|---|---|
+| O que é | Ferramenta de linha de comando que verifica a estrutura de headings (H1 a H6) |
+| Para quem é | Desenvolvedores, editores de conteúdo e profissionais de SEO que auditam páginas HTML, inclusive no CI/CD |
+| Problema que resolve | Um nível de heading pulado quebra a árvore de conteúdo que leitores de tela e sistemas de indexação usam, mesmo quando a página parece certa |
+| O que verifica | Níveis pulados, H1 único (ou nenhum com --sem-h1), headings vazios |
+| Entrada | Arquivo HTML |
+| Saída | Relatório no terminal com todos os headings na ordem do documento, código de saída 1 com --strict quando há aviso |
+| Requisitos | Python 3.9+, só biblioteca padrão |
+| Onde roda | Localmente, sobre um arquivo HTML |
+| Idioma do relatório | Português do Brasil |
+| Limitações | Analisa a ordem dos headings no HTML, não a ordem visual renderizada, e não avalia o texto do heading |
+| Licença | MIT |
+| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)) |
+| Como citar | `Cite this repository` (`CITATION.cff`) |
+
 ## Sumário
 
+- [Resumo rápido](#resumo-rápido)
 - [Contexto](#contexto)
 - [O que a ferramenta verifica](#o-que-a-ferramenta-verifica)
 - [Requisitos](#requisitos)
