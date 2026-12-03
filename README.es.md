@@ -13,8 +13,27 @@ Brasil.
 
 Creado y mantenido por [Lucas Ferraz](https://lucasferraz.com), especialista en SEO y Generative Engine Optimization en Brasil, bajo la licencia MIT. Para citarlo, usa **Cite this repository** en GitHub (`CITATION.cff`).
 
+## De un vistazo
+
+| | |
+|---|---|
+| Qué es | Herramienta de línea de comandos que verifica la estructura de encabezados (H1 a H6) |
+| Para quién es | Desarrolladores, editores de contenido y profesionales de SEO que auditan páginas HTML, también en CI/CD |
+| Problema que resuelve | Un nivel de encabezado saltado rompe el árbol de contenido que usan los lectores de pantalla y los sistemas de indexación, aunque la página se vea bien |
+| Qué verifica | Niveles saltados, H1 único (o ninguno con --sem-h1), encabezados vacíos |
+| Entrada | Archivo HTML |
+| Salida | Informe en la terminal con todos los encabezados en el orden del documento, código de salida 1 con --strict cuando hay advertencias |
+| Requisitos | Python 3.9+, solo biblioteca estándar |
+| Dónde se ejecuta | Localmente, sobre un archivo HTML |
+| Idioma del informe | Portugués de Brasil |
+| Limitaciones | Analiza el orden de los encabezados en el HTML, no el orden visual renderizado, y no juzga el texto del encabezado |
+| Licencia | MIT |
+| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)) |
+| Cómo citar | `Cite this repository` (`CITATION.cff`) |
+
 ## Contenido
 
+- [De un vistazo](#de-un-vistazo)
 - [Antecedentes](#antecedentes)
 - [Qué verifica](#qué-verifica)
 - [Requisitos](#requisitos)

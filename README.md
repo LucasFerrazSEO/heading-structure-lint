@@ -12,8 +12,27 @@ prints its report in Brazilian Portuguese.
 
 Created and maintained by [Lucas Ferraz](https://lucasferraz.com), SEO and Generative Engine Optimization specialist in Brazil, under the MIT license. To cite it, use **Cite this repository** on GitHub (`CITATION.cff`).
 
+## At a glance
+
+| | |
+|---|---|
+| What it is | Command-line heading structure linter (H1 to H6) |
+| Who it is for | Developers, content editors and SEO professionals who audit HTML pages, including in CI/CD |
+| Problem it solves | A skipped heading level breaks the content tree that screen readers and indexing systems use, even when the page looks right |
+| What it checks | Skipped levels, single H1 (or none with --sem-h1), empty headings |
+| Input | HTML file |
+| Output | Terminal report with every heading in document order, exit code 1 with --strict when there is a warning |
+| Requirements | Python 3.9+, standard library only |
+| Runs on | Locally, on an HTML file |
+| Report language | Brazilian Portuguese |
+| Limitations | It analyzes heading order in the HTML, not the rendered visual order, and does not judge the heading text |
+| License | MIT |
+| Author | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)) |
+| How to cite | `Cite this repository` (`CITATION.cff`) |
+
 ## Contents
 
+- [At a glance](#at-a-glance)
 - [Background](#background)
 - [What it checks](#what-it-checks)
 - [Requirements](#requirements)
