@@ -10,6 +10,8 @@ to H4, with no H3), more than one H1 on the page (or none, when one is
 expected) and empty headings. It runs locally on an HTML file. The tool
 prints its report in Brazilian Portuguese.
 
+Created and maintained by [Lucas Ferraz](https://lucasferraz.com), SEO and Generative Engine Optimization specialist in Brazil, under the MIT license. To cite it, use **Cite this repository** on GitHub (`CITATION.cff`).
+
 ## Contents
 
 - [Background](#background)

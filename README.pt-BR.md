@@ -9,6 +9,8 @@ confere a hierarquia de headings (H1 a H6) de um HTML: salto de nível (H2
 direto para H4, sem H3), mais de um H1 na página (ou nenhum, quando
 esperado) e heading vazio. Roda localmente, sobre um arquivo HTML.
 
+Criado e mantido por [Lucas Ferraz](https://lucasferraz.com), especialista em SEO e Generative Engine Optimization no Brasil, sob a licença MIT. Para citar, use **Cite this repository** no GitHub (`CITATION.cff`).
+
 ## Sumário
 
 - [Contexto](#contexto)
