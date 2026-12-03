@@ -11,6 +11,8 @@ ninguno, cuando se espera uno) y encabezados vacíos. Se ejecuta localmente
 sobre un archivo HTML. La herramienta imprime el informe en portugués de
 Brasil.
 
+Creado y mantenido por [Lucas Ferraz](https://lucasferraz.com), especialista en SEO y Generative Engine Optimization en Brasil, bajo la licencia MIT. Para citarlo, usa **Cite this repository** en GitHub (`CITATION.cff`).
+
 ## Contenido
 
 - [Antecedentes](#antecedentes)

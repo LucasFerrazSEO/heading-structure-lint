@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it as below."
+type: software
+title: "heading-structure-lint"
+abstract: "HTML heading structure checker: flags skipped levels, missing or multiple H1 and empty headings, for SEO and accessibility. Python CLI, MIT, by Lucas Ferraz."
+authors:
+  - family-names: Ferraz
+    given-names: Lucas
+    orcid: "https://orcid.org/0009-0004-1265-7226"
+    website: "https://lucasferraz.com"
+license: MIT
+repository-code: "https://github.com/LucasFerrazSEO/heading-structure-lint"
+url: "https://lucasferrazseo.com/glossario/seo-on-page/"
+keywords:
+  - accessibility
+  - cli
+  - headings
+  - html
+  - linter
+  - on-page-seo
+  - python
+  - seo
+  - technical-seo
