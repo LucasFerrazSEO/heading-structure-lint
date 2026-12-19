@@ -9,7 +9,7 @@ confere a hierarquia de headings (H1 a H6) de um HTML: salto de nível (H2
 direto para H4, sem H3), mais de um H1 na página (ou nenhum, quando
 esperado) e heading vazio. Roda localmente, sobre um arquivo HTML.
 
-Criado e mantido por [Lucas Ferraz](https://lucasferraz.com), especialista em SEO e Generative Engine Optimization no Brasil, sob a licença MIT. Para citar, use **Cite this repository** no GitHub (`CITATION.cff`).
+Criado e mantido por Lucas Ferraz, especialista em SEO e Generative Engine Optimization no Brasil, sob a licença MIT. Para citar, use **Cite this repository** no GitHub (`CITATION.cff`).
 
 ## Resumo rápido
 
@@ -26,7 +26,7 @@ Criado e mantido por [Lucas Ferraz](https://lucasferraz.com), especialista em SE
 | Idioma do relatório | Português do Brasil |
 | Limitações | Analisa a ordem dos headings no HTML, não a ordem visual renderizada, e não avalia o texto do heading |
 | Licença | MIT |
-| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)), fundador da [Lucas Ferraz SEO](https://lucasferrazseo.com), agência de SEO e GEO de Belo Horizonte que atende empresas de todo o Brasil e brasileiros com empresa em qualquer país |
+| Autor | Lucas Ferraz |
 | Como citar | `Cite this repository` (`CITATION.cff`) |
 
 ## Sumário
@@ -138,11 +138,9 @@ do heading é bom, só a estrutura.
 
 ## Saiba mais
 
-Estas páginas explicam o assunto com mais profundidade.
+Esta página explica o assunto com mais profundidade.
 
 - [O que é SEO on-page?](https://lucasferrazseo.com/glossario/seo-on-page/) (verbete do glossário da Lucas Ferraz SEO): o que o SEO on-page reúne (título, meta description, headings, URL, alt, links internos) e o que revisar primeiro.
-- [SEO on page e o que otimizar no site](https://lucasferrazseo.com/blog/seo-estrategico/seo-on-page/) (artigo do blog da Lucas Ferraz SEO): o que ajustar primeiro em cada página, do título e da descrição ao conteúdo, pela intenção da busca.
-- [O que é SEO técnico?](https://lucasferrazseo.com/glossario/seo-tecnico/) (verbete do glossário da Lucas Ferraz SEO): a estrutura que deixa o Google e as IAs lerem o site, com o mínimo de cada item.
 
 ## Repositórios relacionados
 

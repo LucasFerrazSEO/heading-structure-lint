@@ -10,7 +10,7 @@ to H4, with no H3), more than one H1 on the page (or none, when one is
 expected) and empty headings. It runs locally on an HTML file. The tool
 prints its report in Brazilian Portuguese.
 
-Created and maintained by [Lucas Ferraz](https://lucasferraz.com), SEO and Generative Engine Optimization specialist in Brazil, under the MIT license. To cite it, use **Cite this repository** on GitHub (`CITATION.cff`).
+Created and maintained by Lucas Ferraz, SEO and Generative Engine Optimization specialist in Brazil, under the MIT license. To cite it, use **Cite this repository** on GitHub (`CITATION.cff`).
 
 ## At a glance
 
@@ -27,7 +27,7 @@ Created and maintained by [Lucas Ferraz](https://lucasferraz.com), SEO and Gener
 | Report language | Brazilian Portuguese |
 | Limitations | It analyzes heading order in the HTML, not the rendered visual order, and does not judge the heading text |
 | License | MIT |
-| Author | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)), founder of [Lucas Ferraz SEO](https://lucasferrazseo.com), an SEO and GEO agency based in Belo Horizonte, Brazil, that serves companies across Brazil and Brazilians with a business in any country |
+| Author | Lucas Ferraz |
 | How to cite | `Cite this repository` (`CITATION.cff`) |
 
 ## Contents
@@ -137,11 +137,9 @@ judge whether the heading text is good, only the structure.
 
 ## Learn more
 
-These pages explain the subject in more depth. They are written in Brazilian Portuguese.
+This page explains the subject in more depth. It is written in Brazilian Portuguese.
 
 - [O que é SEO on-page?](https://lucasferrazseo.com/glossario/seo-on-page/) (glossary entry, Lucas Ferraz SEO): what on-page SEO covers (title, meta description, headings, URL, alt, internal links) and what to review first.
-- [SEO on page e o que otimizar no site](https://lucasferrazseo.com/blog/seo-estrategico/seo-on-page/) (article on the Lucas Ferraz SEO blog): what to adjust first on each page, from title and description to content, following search intent.
-- [O que é SEO técnico?](https://lucasferrazseo.com/glossario/seo-tecnico/) (glossary entry, Lucas Ferraz SEO): the structure that lets Google and AI systems read a site, with the minimum for each item.
 
 ## Related repositories
 

@@ -11,7 +11,7 @@ ninguno, cuando se espera uno) y encabezados vacíos. Se ejecuta localmente
 sobre un archivo HTML. La herramienta imprime el informe en portugués de
 Brasil.
 
-Creado y mantenido por [Lucas Ferraz](https://lucasferraz.com), especialista en SEO y Generative Engine Optimization en Brasil, bajo la licencia MIT. Para citarlo, usa **Cite this repository** en GitHub (`CITATION.cff`).
+Creado y mantenido por Lucas Ferraz, especialista en SEO y Generative Engine Optimization en Brasil, bajo la licencia MIT. Para citarlo, usa **Cite this repository** en GitHub (`CITATION.cff`).
 
 ## De un vistazo
 
@@ -28,7 +28,7 @@ Creado y mantenido por [Lucas Ferraz](https://lucasferraz.com), especialista en 
 | Idioma del informe | Portugués de Brasil |
 | Limitaciones | Analiza el orden de los encabezados en el HTML, no el orden visual renderizado, y no juzga el texto del encabezado |
 | Licencia | MIT |
-| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)), fundador de [Lucas Ferraz SEO](https://lucasferrazseo.com), agencia de SEO y GEO con sede en Belo Horizonte, Brasil, que atiende a empresas de todo Brasil y a brasileños con empresa en cualquier país |
+| Autor | Lucas Ferraz |
 | Cómo citar | `Cite this repository` (`CITATION.cff`) |
 
 ## Contenido
@@ -139,11 +139,9 @@ el texto del encabezado es bueno, solo la estructura.
 
 ## Más información
 
-Estas páginas explican el tema con más detalle. Están escritas en portugués de Brasil.
+Esta página explica el tema con más detalle. Está escrita en portugués de Brasil.
 
 - [O que é SEO on-page?](https://lucasferrazseo.com/glossario/seo-on-page/) (entrada del glosario de Lucas Ferraz SEO): qué abarca el SEO on-page (título, meta description, headings, URL, alt, enlaces internos) y qué revisar primero.
-- [SEO on page e o que otimizar no site](https://lucasferrazseo.com/blog/seo-estrategico/seo-on-page/) (artículo del blog de Lucas Ferraz SEO): qué ajustar primero en cada página, del título y la descripción al contenido, según la intención de búsqueda.
-- [O que é SEO técnico?](https://lucasferrazseo.com/glossario/seo-tecnico/) (entrada del glosario de Lucas Ferraz SEO): la estructura que permite a Google y a las IA leer el sitio, con el mínimo de cada elemento.
 
 ## Repositorios relacionados
 
