@@ -144,6 +144,8 @@ Esta página explica o assunto com mais profundidade.
 
 ## Repositórios relacionados
 
+Dentro do WordPress, o plugin gratuito [Facilitated Routines](https://wordpress.org/plugins/facilitated-routines/) confere o H1 e a ordem dos headings nas páginas prontas do site.
+
 Outros repositórios de código aberto do mesmo autor:
 
 - [chunk-boundary-lint](https://github.com/LucasFerrazSEO/chunk-boundary-lint): CLI que confere se o primeiro parágrafo de cada seção se sustenta sozinho quando uma IA o extrai.

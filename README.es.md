@@ -145,6 +145,8 @@ Esta página explica el tema con más detalle. Está escrita en portugués de Br
 
 ## Repositorios relacionados
 
+Dentro de WordPress, el plugin gratuito [Facilitated Routines](https://wordpress.org/plugins/facilitated-routines/) comprueba el H1 y el orden de los encabezados en las páginas terminadas del sitio.
+
 Otros repositorios de código abierto del mismo autor:
 
 - [chunk-boundary-lint](https://github.com/LucasFerrazSEO/chunk-boundary-lint): CLI que comprueba si el primer párrafo de cada sección se sostiene solo cuando una IA lo extrae.

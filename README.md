@@ -143,6 +143,8 @@ This page explains the subject in more depth. It is written in Brazilian Portugu
 
 ## Related repositories
 
+Inside WordPress, the free plugin [Facilitated Routines](https://wordpress.org/plugins/facilitated-routines/) checks the H1 and the order of the headings in the finished pages of the site.
+
 Other open source repositories by the same author:
 
 - [chunk-boundary-lint](https://github.com/LucasFerrazSEO/chunk-boundary-lint): CLI that checks whether the first paragraph of each section stands on its own when an AI extracts it.
